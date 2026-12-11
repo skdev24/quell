@@ -37,7 +37,7 @@
 
 **🏆 1st place, Night Shift London 2026** · $15,000 prize
 
-Quell won first place out of 500 builders at [Night Shift](https://luma.com/nightshift-london),
+Quell won first place out of 500+ applications at [Night Shift](https://luma.com/nightshift-london),
 a 42-hour hackathon in Canary Wharf run by [Mubit](https://mubit.ai) for its launch
 (23–25 October 2026), built as team Cubit. Projects were judged on use of Mubit,
 usefulness, technical execution and the live demo; the brief was to turn corrections into
